@@ -1,132 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" font-family="system-ui,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="730" viewBox="0 0 1160 730" font-family="system-ui,'Segoe UI',Helvetica,Arial,sans-serif">
 <defs>
-  <linearGradient id="branchGrad" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#6b5a39"/><stop offset="100%" stop-color="#cdbf9c"/>
-  </linearGradient>
-  <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
-    <path d="M0,0 L7,3 L0,6 z" fill="#b4342b"/></marker>
-  <marker id="ag" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
-    <path d="M0,0 L7,3 L0,6 z" fill="#1d7a52"/></marker>
-  <marker id="ab" markerWidth="11" markerHeight="11" refX="8" refY="3.5" orient="auto">
-    <path d="M0,0 L8,3.5 L0,7 z" fill="#2c4a6e"/></marker>
-  <marker id="ak" markerWidth="8" markerHeight="8" refX="6" refY="2.8" orient="auto">
-    <path d="M0,0 L6,2.8 L0,5.6 z" fill="#333"/></marker>
+  <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#6b5a39"/><stop offset="100%" stop-color="#cdbf9c"/></linearGradient>
+  <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#b4342b"/></marker>
+  <marker id="ag" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#1d7a52"/></marker>
+  <marker id="ab" markerWidth="11" markerHeight="11" refX="8" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 z" fill="#2c4a6e"/></marker>
 </defs>
-
-<rect width="1160" height="700" fill="#fbfaf8"/>
+<rect width="1160" height="730" fill="#fbfaf8"/>
 <text x="32" y="38" font-size="21" font-weight="600" fill="#1b2d3e">Building the configuration space: physics in the workspace, geometry in C-space</text>
 <text x="32" y="60" font-size="13.5" fill="#5c6b78">The manifold is unchanged. Two things are added to it: a validity labeling V, and a contact-induced metric G.</text>
 
-<!-- ============ PANEL 1 : WORKSPACE ============ -->
-<rect x="28" y="78" width="420" height="452" rx="10" fill="#ffffff" stroke="#d6cfc2"/>
-<text x="46" y="104" font-size="13" font-weight="700" fill="#8a6d1f" letter-spacing="0.6">① WORKSPACE — where the physics lives</text>
+<!-- ============ PANEL 1 ============ -->
+<rect x="28" y="78" width="420" height="482" rx="10" fill="#fff" stroke="#d6cfc2"/>
+<text x="46" y="104" font-size="13" font-weight="700" fill="#8a6d1f" letter-spacing="0.5">1 · WORKSPACE — where the physics lives</text>
 
-<!-- branch -->
-<line x1="78" y1="372" x2="400" y2="340" stroke="url(#branchGrad)" stroke-width="40" stroke-linecap="round"/>
-<!-- rest surface (dashed) -->
-<line x1="78" y1="352" x2="400" y2="320" stroke="#9b8a63" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="300" y="312" font-size="10.5" fill="#8a7a55">branch surface at rest</text>
-<!-- deflected surface -->
-<path d="M78,352 L196,340 Q240,336 240,358 Q240,336 286,330 L400,320"
-      fill="none" stroke="#4a3d22" stroke-width="2.4"/>
-<!-- gripper -->
-<circle cx="240" cy="330" r="26" fill="#587ba3" stroke="#2c4a6e" stroke-width="2"/>
-<text x="240" y="334" font-size="10" fill="#fff" text-anchor="middle" font-weight="600">gripper</text>
+<line x1="226" y1="300" x2="220" y2="246" stroke="#b4342b" stroke-width="2.6" marker-end="url(#ar)"/>
+<text x="240" y="252" font-size="12" fill="#b4342b" font-weight="700">n̂ — normal</text>
+<text x="240" y="268" font-size="10.5" fill="#b4342b">EXPENSIVE   w_n</text>
 
-<!-- pen = delta -->
-<line x1="186" y1="341" x2="186" y2="363" stroke="#b4342b" stroke-width="1.6"/>
-<line x1="181" y1="341" x2="191" y2="341" stroke="#b4342b" stroke-width="1.6"/>
-<line x1="181" y1="363" x2="191" y2="363" stroke="#b4342b" stroke-width="1.6"/>
-<text x="176" y="357" font-size="11.5" fill="#b4342b" text-anchor="end" font-weight="600">pen = δ</text>
-<text x="176" y="372" font-size="9.5" fill="#b4342b" text-anchor="end">penetration = deflection</text>
+<line x1="80" y1="360" x2="400" y2="336" stroke="url(#bg1)" stroke-width="40" stroke-linecap="round"/>
+<line x1="78" y1="340" x2="398" y2="316" stroke="#9b8a63" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="398" y="304" font-size="10" fill="#8a7a55" text-anchor="end">surface at rest</text>
+<path d="M78,340 L180,332 C200,333 206,352 226,352 C246,352 252,327 272,326 L398,316" fill="none" stroke="#4a3d22" stroke-width="2.4"/>
+<circle cx="226" cy="328" r="24" fill="#587ba3" stroke="#2c4a6e" stroke-width="2"/>
+<text x="192" y="332" font-size="10.5" fill="#2c4a6e" text-anchor="end" font-weight="600">gripper</text>
 
-<!-- normal arrow : expensive -->
-<line x1="240" y1="356" x2="228" y2="258" stroke="#b4342b" stroke-width="2.6" marker-end="url(#ar)"/>
-<text x="236" y="248" font-size="12" fill="#b4342b" font-weight="700">n̂ — normal</text>
-<text x="236" y="263" font-size="10.5" fill="#b4342b">EXPENSIVE  (w_n)</text>
+<line x1="226" y1="352" x2="302" y2="352" stroke="#b4342b" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="302" y1="323" x2="302" y2="352" stroke="#b4342b" stroke-width="1.6"/>
+<line x1="297" y1="323" x2="307" y2="323" stroke="#b4342b" stroke-width="1.6"/>
+<line x1="297" y1="352" x2="307" y2="352" stroke="#b4342b" stroke-width="1.6"/>
+<text x="312" y="334" font-size="11.5" fill="#b4342b" font-weight="700">pen = δ</text>
+<text x="312" y="348" font-size="9.5" fill="#b4342b">= deflection</text>
 
-<!-- axial tangent : cheap -->
-<line x1="258" y1="348" x2="350" y2="339" stroke="#1d7a52" stroke-width="2.6" marker-end="url(#ag)"/>
-<text x="300" y="396" font-size="11.5" fill="#1d7a52" font-weight="700" text-anchor="middle">axial — cheap</text>
-<!-- circumferential cross-section -->
-<ellipse cx="392" cy="342" rx="9" ry="20" fill="none" stroke="#1d7a52" stroke-width="2.2" stroke-dasharray="4 3"/>
-<path d="M392,322 a9,20 0 0 1 8,14" fill="none" stroke="#1d7a52" stroke-width="2.4" marker-end="url(#ag)"/>
-<text x="406" y="382" font-size="11" fill="#1d7a52" font-weight="700" text-anchor="middle">circumferential</text>
-<text x="406" y="395" font-size="10.5" fill="#1d7a52" text-anchor="middle">also cheap</text>
+<line x1="254" y1="322" x2="332" y2="316" stroke="#1d7a52" stroke-width="2.6" marker-end="url(#ag)"/>
+<text x="150" y="400" font-size="11.5" fill="#1d7a52" font-weight="700">axial — cheap</text>
+<ellipse cx="392" cy="334" rx="8" ry="19" fill="none" stroke="#1d7a52" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M392,315 a8,19 0 0 1 7,13" fill="none" stroke="#1d7a52" stroke-width="2.3" marker-end="url(#ag)"/>
+<text x="322" y="400" font-size="11.5" fill="#1d7a52" font-weight="700">circumferential</text>
+<text x="322" y="415" font-size="10.5" fill="#1d7a52">also cheap</text>
 
-<!-- stiffness gradient bar -->
-<rect x="78" y="432" width="322" height="11" rx="5" fill="url(#branchGrad)"/>
-<text x="78" y="460" font-size="11" fill="#4a3d22" font-weight="600">root: stiff  k(0)</text>
-<text x="400" y="460" font-size="11" fill="#7a6b47" font-weight="600" text-anchor="end">tip: compliant  k(1)</text>
-<text x="78" y="480" font-size="11" fill="#5c6b78">cantilever stiffness profile  k(t)  along arc length</text>
-<text x="78" y="504" font-size="11.5" fill="#1b2d3e" font-weight="600">w_n ∝ k(t)·(1 + pen/allow(t))     w_t = μ · w_n</text>
+<rect x="80" y="444" width="318" height="10" rx="5" fill="url(#bg1)"/>
+<text x="80" y="472" font-size="11" fill="#4a3d22" font-weight="600">root: stiff  k(0)</text>
+<text x="398" y="472" font-size="11" fill="#7a6b47" font-weight="600" text-anchor="end">tip: compliant  k(1)</text>
+<text x="80" y="492" font-size="10.5" fill="#5c6b78">cantilever stiffness k(t) along arc length</text>
+<text x="80" y="520" font-size="11.5" fill="#1b2d3e" font-weight="600">w_n  ∝  k(t) · (1 + pen/allow(t))</text>
+<text x="80" y="540" font-size="11.5" fill="#1b2d3e" font-weight="600">w_t  =  μ · w_n</text>
 
-<!-- ============ PANEL 2 : PULLBACK ============ -->
-<line x1="466" y1="300" x2="588" y2="300" stroke="#2c4a6e" stroke-width="3" marker-end="url(#ab)"/>
-<text x="527" y="236" font-size="12.5" font-weight="700" fill="#2c4a6e" text-anchor="middle">② PULL BACK</text>
-<text x="527" y="256" font-size="11" fill="#5c6b78" text-anchor="middle">workspace → C-space</text>
-<text x="527" y="275" font-size="11" fill="#5c6b78" text-anchor="middle">via Jacobians</text>
-<text x="527" y="334" font-size="11.5" fill="#1b2d3e" text-anchor="middle" font-weight="600">W = w_n n̂n̂ᵀ</text>
-<text x="527" y="351" font-size="11.5" fill="#1b2d3e" text-anchor="middle" font-weight="600">+ w_t(I − n̂n̂ᵀ)</text>
-<text x="527" y="378" font-size="12" fill="#2c4a6e" text-anchor="middle" font-weight="700">G(q) = I + Σᵢ Jᵢᵀ W Jᵢ</text>
+<!-- ============ PULLBACK ============ -->
+<text x="533" y="240" font-size="12.5" font-weight="700" fill="#2c4a6e" text-anchor="middle">2 · PULL BACK</text>
+<text x="533" y="262" font-size="11" fill="#5c6b78" text-anchor="middle">workspace → C-space</text>
+<text x="533" y="280" font-size="11" fill="#5c6b78" text-anchor="middle">via Jacobians</text>
+<line x1="472" y1="308" x2="592" y2="308" stroke="#2c4a6e" stroke-width="3" marker-end="url(#ab)"/>
+<text x="533" y="346" font-size="11.5" fill="#1b2d3e" text-anchor="middle" font-weight="600">W = w_n n̂n̂ᵀ</text>
+<text x="533" y="364" font-size="11.5" fill="#1b2d3e" text-anchor="middle" font-weight="600">+ w_t (I − n̂n̂ᵀ)</text>
+<text x="533" y="430" font-size="12" fill="#2c4a6e" text-anchor="middle" font-weight="700">G(q) = I + Σᵢ Jᵢᵀ W Jᵢ</text>
 
-<!-- ============ PANEL 3 : C-SPACE ============ -->
-<rect x="606" y="78" width="524" height="452" rx="10" fill="#ffffff" stroke="#d6cfc2"/>
-<text x="624" y="104" font-size="13" font-weight="700" fill="#8a6d1f" letter-spacing="0.6">③ CONFIGURATION MANIFOLD ℳ — unchanged</text>
+<!-- ============ PANEL 3 ============ -->
+<rect x="606" y="78" width="524" height="482" rx="10" fill="#fff" stroke="#d6cfc2"/>
+<text x="624" y="104" font-size="13" font-weight="700" fill="#8a6d1f" letter-spacing="0.5">3 · CONFIGURATION MANIFOLD ℳ — unchanged</text>
 
-<rect x="628" y="120" width="480" height="356" rx="12" fill="#fdfdfb" stroke="#b9b1a2" stroke-width="1.6"/>
-<!-- hard -->
-<path d="M628,420 L1108,420 L1108,464 a12,12 0 0 1 -12,12 L640,476 a12,12 0 0 1 -12,-12 Z" fill="#4a4a4a"/>
-<text x="648" y="452" font-size="12.5" fill="#ffffff" font-weight="700">𝒞_hard   V = 0   — trunk, past the deformation limit</text>
-<!-- soft -->
-<rect x="628" y="344" width="480" height="76" fill="#f7e5bb"/>
-<line x1="628" y1="344" x2="1108" y2="344" stroke="#d9bd77" stroke-width="1.4"/>
-<text x="648" y="364" font-size="12.5" fill="#7a5f16" font-weight="700">𝒞_soft   V = 1,  G = I + ΣJᵀWJ</text>
-<!-- air -->
-<text x="648" y="152" font-size="12.5" fill="#43586b" font-weight="700">𝒞_air   V = 1,  G = I</text>
+<rect x="628" y="120" width="480" height="380" rx="12" fill="#fdfdfb" stroke="#b9b1a2" stroke-width="1.6"/>
+<path d="M628,425 L1108,425 L1108,488 a12,12 0 0 1 -12,12 L640,500 a12,12 0 0 1 -12,-12 Z" fill="#4a4a4a"/>
+<rect x="628" y="350" width="480" height="75" fill="#f7e5bb"/>
+<line x1="628" y1="350" x2="1108" y2="350" stroke="#d9bd77" stroke-width="1.4"/>
 
-<!-- isotropic ellipse -->
-<circle cx="736" cy="226" r="27" fill="none" stroke="#2c4a6e" stroke-width="2.2" stroke-dasharray="5 4"/>
-<text x="736" y="279" font-size="10.5" fill="#2c4a6e" text-anchor="middle">unit-cost ball</text>
-<text x="736" y="292" font-size="10.5" fill="#2c4a6e" text-anchor="middle" font-weight="700">isotropic</text>
+<text x="648" y="150" font-size="12.5" fill="#43586b" font-weight="700">𝒞_air     V = 1,  G = I</text>
+<text x="648" y="370" font-size="12.5" fill="#7a5f16" font-weight="700">𝒞_soft    V = 1</text>
+<text x="648" y="388" font-size="11" fill="#7a5f16">G = I + Σ JᵀWJ</text>
+<text x="648" y="462" font-size="12.5" fill="#fff" font-weight="700">𝒞_hard   V = 0    trunk · past the deformation limit</text>
 
-<!-- anisotropic ellipse -->
-<ellipse cx="898" cy="382" rx="46" ry="12" fill="none" stroke="#b4342b" stroke-width="2.4"/>
-<text x="898" y="326" font-size="10.5" fill="#b4342b" text-anchor="middle" font-weight="700">unit-cost ellipse: squashed along n̂</text>
-<text x="898" y="412" font-size="10" fill="#b4342b" text-anchor="middle">short = expensive · long = cheap</text>
+<circle cx="872" cy="194" r="24" fill="none" stroke="#2c4a6e" stroke-width="2.2" stroke-dasharray="5 4"/>
+<text x="872" y="238" font-size="10.5" fill="#2c4a6e" text-anchor="middle">unit-cost ball</text>
+<text x="872" y="252" font-size="10.5" fill="#2c4a6e" text-anchor="middle" font-weight="700">isotropic</text>
 
-<!-- path -->
-<path d="M664,170 C700,230 700,300 760,352 C820,392 880,398 980,384"
-      fill="none" stroke="#1d7a52" stroke-width="3" marker-end="url(#ag)"/>
-<circle cx="664" cy="170" r="6" fill="#1d7a52"/>
-<text x="676" y="168" font-size="11" fill="#1d7a52" font-weight="600">start</text>
-<path d="M980,384 l6,-17 l6,17 l-18,-11 h24 z" fill="#8a6d1f"/>
-<text x="1000" y="372" font-size="11" fill="#8a6d1f" font-weight="700">goal — inside 𝒞_soft</text>
-<text x="800" y="438" font-size="11" fill="#1d7a52" font-weight="600" text-anchor="middle">the path slides along the soft region instead of pressing through it</text>
-<text x="800" y="453" font-size="10.5" fill="#5c6b78" text-anchor="middle">— not because it was told to, but because that is what "straight" means here</text>
+<ellipse cx="920" cy="390" rx="36" ry="9" fill="none" stroke="#b4342b" stroke-width="2.4"/>
+<text x="920" y="332" font-size="10.5" fill="#b4342b" text-anchor="middle" font-weight="700">unit-cost ellipse — squashed along n̂</text>
+<text x="920" y="415" font-size="9.5" fill="#b4342b" text-anchor="middle">short = expensive · long = cheap</text>
 
-<!-- ============ BOTTOM : RECIPE ============ -->
-<rect x="28" y="548" width="1102" height="128" rx="10" fill="#f2f5f3" stroke="#cfd8d2"/>
-<text x="46" y="574" font-size="13" font-weight="700" fill="#1b2d3e">WHAT THE PLANNER NEEDS — two functions changed, one added</text>
+<path d="M664,172 C702,250 712,322 772,372 C832,412 880,404 974,394" fill="none" stroke="#1d7a52" stroke-width="3" marker-end="url(#ag)"/>
+<circle cx="664" cy="172" r="6" fill="#1d7a52"/>
+<text x="678" y="170" font-size="11" fill="#1d7a52" font-weight="600">start</text>
+<path d="M978,396 l6,-17 l6,17 l-18,-11 h24 z" fill="#8a6d1f"/>
+<text x="1002" y="392" font-size="11" fill="#8a6d1f" font-weight="700">goal</text>
+<text x="1002" y="406" font-size="10" fill="#8a6d1f">in 𝒞_soft</text>
 
-<text x="52" y="600" font-size="11.5" fill="#1b2d3e" font-weight="700">NEW   G(q)</text>
-<text x="52" y="617" font-size="11" fill="#43586b">FK → signed distance → n̂, pen, k(t)</text>
-<text x="52" y="632" font-size="11" fill="#43586b">→ W → pull back with Jᵀ</text>
-<text x="52" y="651" font-size="10.5" fill="#7a8894">the whole model lives here</text>
+<text x="628" y="524" font-size="11" fill="#1d7a52" font-weight="600">The path slides along the soft region instead of pressing through it —</text>
+<text x="628" y="541" font-size="10.5" fill="#5c6b78">not because it was told to, but because that is what “straight” means here.</text>
 
-<line x1="330" y1="586" x2="330" y2="660" stroke="#cfd8d2"/>
-<text x="352" y="600" font-size="11.5" fill="#1b2d3e" font-weight="700">CHANGE   distance</text>
-<text x="352" y="619" font-size="11" fill="#43586b">‖Δ‖  →  √(Δᵀ G(q) Δ)</text>
-<text x="352" y="640" font-size="10.5" fill="#7a8894">decides which node expands</text>
-
-<line x1="610" y1="586" x2="610" y2="660" stroke="#cfd8d2"/>
-<text x="632" y="600" font-size="11.5" fill="#1b2d3e" font-weight="700">CHANGE   steer</text>
-<text x="632" y="619" font-size="11" fill="#43586b">q + εΔ̂  →  q + ε·G⁻¹Δ̂</text>
-<text x="632" y="640" font-size="10.5" fill="#7a8894">this is what bends the edge</text>
-
-<line x1="880" y1="586" x2="880" y2="660" stroke="#cfd8d2"/>
-<text x="902" y="600" font-size="11.5" fill="#1b2d3e" font-weight="700">UNCHANGED</text>
-<text x="902" y="619" font-size="11" fill="#43586b">sample · validity · tree</text>
-<text x="902" y="634" font-size="11" fill="#43586b">insert · termination</text>
-<text x="902" y="653" font-size="10.5" fill="#7a8894">completeness survives by inspection</text>
+<!-- ============ RECIPE ============ -->
+<rect x="28" y="586" width="1102" height="120" rx="10" fill="#f2f5f3" stroke="#cfd8d2"/>
+<text x="46" y="612" font-size="13" font-weight="700" fill="#1b2d3e">WHAT THE PLANNER NEEDS — two functions changed, one added</text>
+<text x="52" y="638" font-size="11.5" fill="#1b2d3e" font-weight="700">NEW   G(q)</text>
+<text x="52" y="656" font-size="11" fill="#43586b">FK → signed distance → n̂, pen, k(t)</text>
+<text x="52" y="672" font-size="11" fill="#43586b">→ W → pull back with Jᵀ</text>
+<text x="52" y="691" font-size="10.5" fill="#7a8894">the whole model lives here</text>
+<line x1="336" y1="624" x2="336" y2="696" stroke="#cfd8d2"/>
+<text x="358" y="638" font-size="11.5" fill="#1b2d3e" font-weight="700">CHANGE   distance</text>
+<text x="358" y="658" font-size="11" fill="#43586b">‖Δ‖   →   √(Δᵀ G(q) Δ)</text>
+<text x="358" y="679" font-size="10.5" fill="#7a8894">decides which node expands</text>
+<line x1="620" y1="624" x2="620" y2="696" stroke="#cfd8d2"/>
+<text x="642" y="638" font-size="11.5" fill="#1b2d3e" font-weight="700">CHANGE   steer</text>
+<text x="642" y="658" font-size="11" fill="#43586b">q + εΔ̂   →   q + ε·G⁻¹Δ̂</text>
+<text x="642" y="679" font-size="10.5" fill="#7a8894">this is what bends the edge</text>
+<line x1="890" y1="624" x2="890" y2="696" stroke="#cfd8d2"/>
+<text x="912" y="638" font-size="11.5" fill="#1b2d3e" font-weight="700">UNCHANGED</text>
+<text x="912" y="658" font-size="11" fill="#43586b">sample · validity · tree insert · termination</text>
+<text x="912" y="679" font-size="10.5" fill="#7a8894">completeness survives by inspection</text>
 </svg>

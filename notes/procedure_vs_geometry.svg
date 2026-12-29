@@ -1,51 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="800" viewBox="0 0 1160 800" font-family="system-ui,'Segoe UI',Helvetica,Arial,sans-serif">
 <defs>
-  <marker id="g1" markerWidth="8" markerHeight="8" refX="6" refY="2.8" orient="auto"><path d="M0,0 L6,2.8 L0,5.6 z" fill="#8a6d1f"/></marker>
-  <marker id="g2" markerWidth="8" markerHeight="8" refX="6" refY="2.8" orient="auto"><path d="M0,0 L6,2.8 L0,5.6 z" fill="#2c4a6e"/></marker>
-  <marker id="g3" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#b4342b"/></marker>
-  <marker id="g4" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#1d7a52"/></marker>
-  <marker id="g5" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#555"/></marker>
+  <marker id="r1" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#b4342b"/></marker>
+  <marker id="k1" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#555"/></marker>
+  <marker id="e1" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#1d7a52"/></marker>
 </defs>
 <rect width="1160" height="800" fill="#fbfaf8"/>
 <text x="32" y="38" font-size="21" font-weight="600" fill="#1b2d3e">Two ways to make a planner respect branch physics</text>
 <text x="32" y="60" font-size="13.5" fill="#5c6b78">Same behaviour sought; opposite architecture. Left: the planner is taught. Right: the space is specified.</text>
 
-<!-- =============== PANEL A : CURRENT =============== -->
-<rect x="28" y="78" width="540" height="372" rx="10" fill="#fff6f4" stroke="#e0bdb6"/>
+<!-- ===== PANEL A ===== -->
+<rect x="28" y="78" width="540" height="382" rx="10" fill="#fff6f4" stroke="#e0bdb6"/>
 <text x="46" y="104" font-size="13.5" font-weight="700" fill="#9c3a2d">CURRENT — physics lives in the PROCEDURE</text>
 
 <rect x="238" y="128" width="118" height="30" rx="5" fill="#fff" stroke="#9aa6b0"/><text x="297" y="148" font-size="12" text-anchor="middle" fill="#1b2d3e">sample</text>
 <rect x="238" y="172" width="118" height="30" rx="5" fill="#fff" stroke="#9aa6b0"/><text x="297" y="192" font-size="12" text-anchor="middle" fill="#1b2d3e">nearest</text>
-<rect x="238" y="216" width="118" height="30" rx="5" fill="#ffe9e4" stroke="#c57a6c" stroke-width="2"/><text x="297" y="236" font-size="12" text-anchor="middle" fill="#9c3a2d" font-weight="700">extend</text>
-<rect x="238" y="260" width="118" height="30" rx="5" fill="#ffe9e4" stroke="#c57a6c" stroke-width="2"/><text x="297" y="280" font-size="12" text-anchor="middle" fill="#9c3a2d" font-weight="700">check</text>
+<rect x="238" y="216" width="118" height="30" rx="5" fill="#ffe0d8" stroke="#c57a6c" stroke-width="2"/><text x="297" y="236" font-size="12" text-anchor="middle" fill="#9c3a2d" font-weight="700">extend</text>
+<rect x="238" y="260" width="118" height="30" rx="5" fill="#ffe0d8" stroke="#c57a6c" stroke-width="2"/><text x="297" y="280" font-size="12" text-anchor="middle" fill="#9c3a2d" font-weight="700">check</text>
 <line x1="297" y1="158" x2="297" y2="172" stroke="#9aa6b0"/><line x1="297" y1="202" x2="297" y2="216" stroke="#9aa6b0"/><line x1="297" y1="246" x2="297" y2="260" stroke="#9aa6b0"/>
 
-<rect x="44" y="126" width="118" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="103" y="142" font-size="10" text-anchor="middle" fill="#9c3a2d">goal bias</text>
-<line x1="162" y1="138" x2="232" y2="140" stroke="#b4342b" stroke-width="1.5" marker-end="url(#g3)"/>
-<rect x="44" y="194" width="118" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="103" y="210" font-size="10" text-anchor="middle" fill="#9c3a2d">nav field  F_att(q)</text>
-<line x1="162" y1="206" x2="232" y2="226" stroke="#b4342b" stroke-width="1.5" marker-end="url(#g3)"/>
-<rect x="44" y="230" width="118" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="103" y="246" font-size="10" text-anchor="middle" fill="#9c3a2d">repulsion  F_rep(q)</text>
-<line x1="162" y1="242" x2="232" y2="234" stroke="#b4342b" stroke-width="1.5" marker-end="url(#g3)"/>
-<rect x="432" y="194" width="124" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="494" y="210" font-size="10" text-anchor="middle" fill="#9c3a2d">project if sev &gt; 0.7</text>
-<line x1="432" y1="206" x2="362" y2="226" stroke="#b4342b" stroke-width="1.5" marker-end="url(#g3)"/>
-<rect x="432" y="262" width="124" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="494" y="278" font-size="10" text-anchor="middle" fill="#9c3a2d">sigmoid reject (random)</text>
-<line x1="432" y1="274" x2="362" y2="275" stroke="#b4342b" stroke-width="1.5" marker-end="url(#g3)"/>
-<rect x="432" y="126" width="124" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="494" y="142" font-size="10" text-anchor="middle" fill="#9c3a2d">face disable (history)</text>
-<line x1="432" y1="138" x2="362" y2="140" stroke="#b4342b" stroke-width="1.5" marker-end="url(#g3)"/>
+<rect x="44" y="126" width="112" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="100" y="142" font-size="10" text-anchor="middle" fill="#9c3a2d">goal bias</text>
+<line x1="158" y1="138" x2="232" y2="140" stroke="#b4342b" stroke-width="1.5" marker-end="url(#r1)"/>
+<rect x="44" y="192" width="112" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="100" y="208" font-size="10" text-anchor="middle" fill="#9c3a2d">nav field F_att(q)</text>
+<line x1="158" y1="204" x2="232" y2="224" stroke="#b4342b" stroke-width="1.5" marker-end="url(#r1)"/>
+<rect x="44" y="230" width="112" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="100" y="246" font-size="10" text-anchor="middle" fill="#9c3a2d">repulsion F_rep(q)</text>
+<line x1="158" y1="242" x2="232" y2="236" stroke="#b4342b" stroke-width="1.5" marker-end="url(#r1)"/>
+<rect x="438" y="126" width="118" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="497" y="142" font-size="10" text-anchor="middle" fill="#9c3a2d">face disable (history)</text>
+<line x1="438" y1="138" x2="362" y2="140" stroke="#b4342b" stroke-width="1.5" marker-end="url(#r1)"/>
+<rect x="438" y="192" width="118" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="497" y="208" font-size="10" text-anchor="middle" fill="#9c3a2d">project if sev &gt; 0.7</text>
+<line x1="438" y1="204" x2="362" y2="224" stroke="#b4342b" stroke-width="1.5" marker-end="url(#r1)"/>
+<rect x="438" y="262" width="118" height="24" rx="4" fill="#fff" stroke="#c57a6c"/><text x="497" y="278" font-size="10" text-anchor="middle" fill="#9c3a2d">sigmoid reject (random)</text>
+<line x1="438" y1="274" x2="362" y2="275" stroke="#b4342b" stroke-width="1.5" marker-end="url(#r1)"/>
 
-<rect x="46" y="320" width="504" height="88" rx="6" fill="#f0f0ee" stroke="#c9c9c4"/>
-<text x="62" y="340" font-size="11" fill="#555" font-weight="700">the space underneath:</text>
-<circle cx="110" cy="372" r="13" fill="none" stroke="#888" stroke-dasharray="3 3"/>
-<circle cx="190" cy="372" r="13" fill="none" stroke="#888" stroke-dasharray="3 3"/>
-<circle cx="270" cy="372" r="13" fill="none" stroke="#888" stroke-dasharray="3 3"/>
-<circle cx="350" cy="372" r="13" fill="none" stroke="#888" stroke-dasharray="3 3"/>
-<circle cx="430" cy="372" r="13" fill="none" stroke="#888" stroke-dasharray="3 3"/>
-<circle cx="510" cy="372" r="13" fill="none" stroke="#888" stroke-dasharray="3 3"/>
-<text x="62" y="402" font-size="10.5" fill="#777">G = I everywhere — identical inside a branch and in open air. The geometry knows nothing.</text>
-<text x="46" y="434" font-size="11.5" fill="#9c3a2d" font-weight="700">The planner knows about branches. The space does not.</text>
+<rect x="46" y="312" width="504" height="86" rx="6" fill="#f0f0ee" stroke="#c9c9c4"/>
+<text x="62" y="332" font-size="11" fill="#555" font-weight="700">the space underneath</text>
+<circle cx="110" cy="364" r="12" fill="none" stroke="#888" stroke-dasharray="3 3"/>
+<circle cx="190" cy="364" r="12" fill="none" stroke="#888" stroke-dasharray="3 3"/>
+<circle cx="270" cy="364" r="12" fill="none" stroke="#888" stroke-dasharray="3 3"/>
+<circle cx="350" cy="364" r="12" fill="none" stroke="#888" stroke-dasharray="3 3"/>
+<circle cx="430" cy="364" r="12" fill="none" stroke="#888" stroke-dasharray="3 3"/>
+<circle cx="510" cy="364" r="12" fill="none" stroke="#888" stroke-dasharray="3 3"/>
+<text x="46" y="418" font-size="10.5" fill="#777">G = I everywhere — identical inside a branch and in open air.</text>
+<text x="46" y="443" font-size="11.5" fill="#9c3a2d" font-weight="700">The planner knows about branches. The space does not.</text>
 
-<!-- =============== PANEL B : NEW =============== -->
-<rect x="592" y="78" width="540" height="372" rx="10" fill="#f3f8f5" stroke="#b3d2c0"/>
+<!-- ===== PANEL B ===== -->
+<rect x="592" y="78" width="540" height="382" rx="10" fill="#f3f8f5" stroke="#b3d2c0"/>
 <text x="610" y="104" font-size="13.5" font-weight="700" fill="#1d6b48">NEW — physics lives in the SPACE</text>
 
 <rect x="802" y="128" width="118" height="30" rx="5" fill="#fff" stroke="#9aa6b0"/><text x="861" y="148" font-size="12" text-anchor="middle" fill="#1b2d3e">sample</text>
@@ -53,71 +51,70 @@
 <rect x="802" y="216" width="118" height="30" rx="5" fill="#fff" stroke="#9aa6b0"/><text x="861" y="236" font-size="12" text-anchor="middle" fill="#1b2d3e">steer</text>
 <rect x="802" y="260" width="118" height="30" rx="5" fill="#fff" stroke="#9aa6b0"/><text x="861" y="280" font-size="12" text-anchor="middle" fill="#1b2d3e">check</text>
 <line x1="861" y1="158" x2="861" y2="172" stroke="#9aa6b0"/><line x1="861" y1="202" x2="861" y2="216" stroke="#9aa6b0"/><line x1="861" y1="246" x2="861" y2="260" stroke="#9aa6b0"/>
-<text x="936" y="192" font-size="10.5" fill="#1d6b48">reads G</text>
-<text x="936" y="236" font-size="10.5" fill="#1d6b48">reads G</text>
-<text x="700" y="186" font-size="11" fill="#7a8894" text-anchor="middle">nothing</text>
-<text x="700" y="202" font-size="11" fill="#7a8894" text-anchor="middle">attached</text>
+<text x="936" y="192" font-size="10.5" fill="#1d6b48" font-weight="600">reads G</text>
+<text x="936" y="236" font-size="10.5" fill="#1d6b48" font-weight="600">reads G</text>
+<text x="700" y="186" font-size="11" fill="#8a94a0" text-anchor="middle">nothing</text>
+<text x="700" y="202" font-size="11" fill="#8a94a0" text-anchor="middle">attached</text>
 
-<rect x="610" y="320" width="504" height="88" rx="6" fill="#eef5f0" stroke="#bcd5c6"/>
-<text x="626" y="340" font-size="11" fill="#1d6b48" font-weight="700">the space underneath:</text>
-<line x1="626" y1="392" x2="1098" y2="378" stroke="#b9a87e" stroke-width="15" stroke-linecap="round"/>
-<circle cx="668" cy="358" r="13" fill="none" stroke="#2c4a6e" stroke-dasharray="3 3"/>
-<ellipse cx="752" cy="362" rx="16" ry="9" fill="none" stroke="#b4342b" stroke-width="1.8"/>
-<ellipse cx="840" cy="360" rx="19" ry="6" fill="none" stroke="#b4342b" stroke-width="2.2"/>
-<ellipse cx="928" cy="357" rx="17" ry="8" fill="none" stroke="#b4342b" stroke-width="1.8"/>
-<circle cx="1030" cy="340" r="13" fill="none" stroke="#2c4a6e" stroke-dasharray="3 3"/>
-<text x="626" y="402" font-size="10.5" fill="#4a6b58">G(q) varies — round in open air, squashed against the branch surface.</text>
-<text x="592" y="434" font-size="11.5" fill="#1d6b48" font-weight="700" x="610">The space knows about branches. The planner does not.</text>
+<rect x="610" y="312" width="504" height="86" rx="6" fill="#eef5f0" stroke="#bcd5c6"/>
+<text x="626" y="332" font-size="11" fill="#1d6b48" font-weight="700">the space underneath</text>
+<line x1="628" y1="388" x2="1096" y2="376" stroke="#b9a87e" stroke-width="13" stroke-linecap="round"/>
+<circle cx="664" cy="352" r="12" fill="none" stroke="#2c4a6e" stroke-dasharray="3 3"/>
+<ellipse cx="756" cy="364" rx="15" ry="8" fill="none" stroke="#b4342b" stroke-width="1.8"/>
+<ellipse cx="848" cy="362" rx="18" ry="5.5" fill="none" stroke="#b4342b" stroke-width="2.2"/>
+<ellipse cx="940" cy="360" rx="16" ry="7" fill="none" stroke="#b4342b" stroke-width="1.8"/>
+<circle cx="1050" cy="346" r="12" fill="none" stroke="#2c4a6e" stroke-dasharray="3 3"/>
+<text x="610" y="418" font-size="10.5" fill="#4a6b58">G(q) varies — round in open air, squashed against the branch surface.</text>
+<text x="610" y="443" font-size="11.5" fill="#1d6b48" font-weight="700">The space knows about branches. The planner does not.</text>
 
-<!-- =============== ROW 2 LEFT : tangent vectors =============== -->
-<rect x="28" y="470" width="540" height="300" rx="10" fill="#fff" stroke="#d6cfc2"/>
-<text x="46" y="496" font-size="13" font-weight="700" fill="#1b2d3e">Why they differ in kind, not degree</text>
+<!-- ===== ROW 2 LEFT ===== -->
+<rect x="28" y="488" width="540" height="286" rx="10" fill="#fff" stroke="#d6cfc2"/>
+<text x="46" y="514" font-size="13" font-weight="700" fill="#1b2d3e">Why they differ in kind, not degree</text>
 
-<text x="46" y="524" font-size="11.5" font-weight="700" fill="#9c3a2d">ADDITIVE — a force added to the intent</text>
-<line x1="80" y1="586" x2="196" y2="586" stroke="#555" stroke-width="2.6" marker-end="url(#g5)"/>
-<text x="138" y="604" font-size="11" fill="#555" text-anchor="middle">Δ  (intent)</text>
-<line x1="196" y1="586" x2="196" y2="540" stroke="#b4342b" stroke-width="2.6" marker-end="url(#g3)"/>
-<text x="212" y="552" font-size="11" fill="#b4342b">F(q)</text>
-<line x1="80" y1="586" x2="196" y2="540" stroke="#9c3a2d" stroke-width="2" stroke-dasharray="5 4"/>
-<text x="46" y="634" font-size="10.5" fill="#9c3a2d">v = Δ + F(q).   Double Δ and the result is not doubled.</text>
-<text x="46" y="650" font-size="10.5" fill="#9c3a2d" font-weight="700">Not homogeneous → no path length → the outcome depends on step size ε.</text>
+<text x="46" y="542" font-size="11.5" font-weight="700" fill="#9c3a2d">ADDITIVE — a force added to the intent</text>
+<line x1="78" y1="604" x2="190" y2="604" stroke="#555" stroke-width="2.6" marker-end="url(#k1)"/>
+<text x="130" y="624" font-size="11" fill="#555" text-anchor="middle">Δ  intent</text>
+<line x1="190" y1="604" x2="190" y2="560" stroke="#b4342b" stroke-width="2.6" marker-end="url(#r1)"/>
+<text x="200" y="570" font-size="11" fill="#b4342b">F(q)</text>
+<line x1="78" y1="604" x2="190" y2="560" stroke="#9c3a2d" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="46" y="652" font-size="10.5" fill="#9c3a2d">v = Δ + F(q).  Doubling Δ does not double v.</text>
+<text x="46" y="669" font-size="10.5" fill="#9c3a2d" font-weight="700">Not homogeneous → no path length.</text>
 
-<text x="302" y="524" font-size="11.5" font-weight="700" fill="#1d6b48">MULTIPLICATIVE — intent transformed</text>
-<ellipse cx="366" cy="586" rx="54" ry="20" fill="none" stroke="#b4342b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<line x1="366" y1="586" x2="470" y2="548" stroke="#555" stroke-width="2.6" marker-end="url(#g5)"/>
-<text x="478" y="544" font-size="11" fill="#555">Δ</text>
-<line x1="366" y1="586" x2="458" y2="574" stroke="#1d7a52" stroke-width="2.8" marker-end="url(#g4)"/>
-<text x="466" y="578" font-size="11" fill="#1d7a52" font-weight="700">G⁻¹Δ</text>
-<text x="302" y="634" font-size="10.5" fill="#1d6b48">v = G⁻¹Δ.   Double Δ and the result doubles.</text>
-<text x="302" y="650" font-size="10.5" fill="#1d6b48" font-weight="700">Homogeneous → path length defined → step-size invariant.</text>
+<text x="302" y="542" font-size="11.5" font-weight="700" fill="#1d6b48">MULTIPLICATIVE — intent transformed</text>
+<ellipse cx="366" cy="600" rx="52" ry="19" fill="none" stroke="#b4342b" stroke-width="1.6" stroke-dasharray="4 3"/>
+<line x1="366" y1="600" x2="462" y2="564" stroke="#555" stroke-width="2.6" marker-end="url(#k1)"/>
+<text x="470" y="560" font-size="11" fill="#555">Δ</text>
+<line x1="366" y1="600" x2="452" y2="589" stroke="#1d7a52" stroke-width="2.8" marker-end="url(#e1)"/>
+<text x="462" y="594" font-size="11" fill="#1d7a52" font-weight="700">G⁻¹Δ</text>
+<text x="302" y="652" font-size="10.5" fill="#1d6b48">v = G⁻¹Δ.  Doubling Δ doubles v.</text>
+<text x="302" y="669" font-size="10.5" fill="#1d6b48" font-weight="700">Homogeneous → path length defined.</text>
 
-<text x="46" y="692" font-size="11" fill="#1b2d3e" font-weight="700">Testable consequence:</text>
-<text x="46" y="712" font-size="10.5" fill="#43586b">run with ε, ε/2, ε/4, ε/8.  The metric planner's path shape converges to a geodesic;</text>
-<text x="46" y="728" font-size="10.5" fill="#43586b">the field planner's keeps changing.  That single plot separates the two formulations.</text>
+<text x="46" y="706" font-size="11" fill="#1b2d3e" font-weight="700">Testable consequence</text>
+<text x="46" y="726" font-size="10.5" fill="#43586b">Run with ε, ε/2, ε/4, ε/8. The metric planner's path shape converges to a geodesic;</text>
+<text x="46" y="743" font-size="10.5" fill="#43586b">the field planner's keeps changing. One plot separates the two formulations.</text>
 
-<!-- =============== ROW 2 RIGHT : the test =============== -->
-<rect x="592" y="470" width="540" height="300" rx="10" fill="#fff" stroke="#d6cfc2"/>
-<text x="610" y="496" font-size="13" font-weight="700" fill="#1b2d3e">Is it a property of the space?  Four clauses.</text>
+<!-- ===== ROW 2 RIGHT ===== -->
+<rect x="592" y="488" width="540" height="286" rx="10" fill="#fff" stroke="#d6cfc2"/>
+<text x="610" y="514" font-size="13" font-weight="700" fill="#1b2d3e">Is it a property of the space?  Four clauses.</text>
+<line x1="610" y1="528" x2="1114" y2="528" stroke="#ddd8ce"/>
+<text x="946" y="548" font-size="10.5" fill="#9c3a2d" text-anchor="middle" font-weight="700">current</text>
+<text x="1058" y="548" font-size="10.5" fill="#1d6b48" text-anchor="middle" font-weight="700">metric</text>
 
-<line x1="610" y1="512" x2="1114" y2="512" stroke="#ddd8ce"/>
-<text x="890" y="532" font-size="10.5" fill="#9c3a2d" text-anchor="middle" font-weight="700">current</text>
-<text x="1030" y="532" font-size="10.5" fill="#1d6b48" text-anchor="middle" font-weight="700">metric</text>
+<text x="614" y="580" font-size="11.5" fill="#1b2d3e">function of (q, v) alone</text>
+<text x="946" y="580" font-size="15" fill="#b4342b" text-anchor="middle">✗</text><text x="1058" y="580" font-size="15" fill="#1d7a52" text-anchor="middle">✓</text>
+<text x="614" y="596" font-size="9.5" fill="#8a94a0">face disable counts past failures</text>
 
-<text x="614" y="566" font-size="11.5" fill="#1b2d3e">function of (q, v) alone</text>
-<text x="890" y="566" font-size="14" fill="#b4342b" text-anchor="middle">✗</text><text x="1030" y="566" font-size="14" fill="#1d7a52" text-anchor="middle">✓</text>
-<text x="614" y="582" font-size="9.5" fill="#8a94a0">face disable counts past failures</text>
+<text x="614" y="628" font-size="11.5" fill="#1b2d3e">deterministic</text>
+<text x="946" y="628" font-size="15" fill="#b4342b" text-anchor="middle">✗</text><text x="1058" y="628" font-size="15" fill="#1d7a52" text-anchor="middle">✓</text>
+<text x="614" y="644" font-size="9.5" fill="#8a94a0">the sigmoid can accept or refuse the same edge</text>
 
-<text x="614" y="614" font-size="11.5" fill="#1b2d3e">deterministic</text>
-<text x="890" y="614" font-size="14" fill="#b4342b" text-anchor="middle">✗</text><text x="1030" y="614" font-size="14" fill="#1d7a52" text-anchor="middle">✓</text>
-<text x="614" y="630" font-size="9.5" fill="#8a94a0">sigmoid can accept or refuse the same edge</text>
+<text x="614" y="676" font-size="11.5" fill="#1b2d3e">continuous</text>
+<text x="946" y="676" font-size="15" fill="#b4342b" text-anchor="middle">✗</text><text x="1058" y="676" font-size="15" fill="#1d7a52" text-anchor="middle">✓</text>
+<text x="614" y="692" font-size="9.5" fill="#8a94a0">nothing at 0.699, projection at 0.701</text>
 
-<text x="614" y="662" font-size="11.5" fill="#1b2d3e">continuous</text>
-<text x="890" y="662" font-size="14" fill="#b4342b" text-anchor="middle">✗</text><text x="1030" y="662" font-size="14" fill="#1d7a52" text-anchor="middle">✓</text>
-<text x="614" y="678" font-size="9.5" fill="#8a94a0">nothing at 0.699, projection at 0.701</text>
+<text x="614" y="724" font-size="11.5" fill="#1b2d3e">planner-independent</text>
+<text x="946" y="724" font-size="15" fill="#b4342b" text-anchor="middle">✗</text><text x="1058" y="724" font-size="15" fill="#1d7a52" text-anchor="middle">✓</text>
+<text x="614" y="740" font-size="9.5" fill="#8a94a0">“extend” rules cannot be handed to a PRM</text>
 
-<text x="614" y="710" font-size="11.5" fill="#1b2d3e">planner-independent</text>
-<text x="890" y="710" font-size="14" fill="#b4342b" text-anchor="middle">✗</text><text x="1030" y="710" font-size="14" fill="#1d7a52" text-anchor="middle">✓</text>
-<text x="614" y="726" font-size="9.5" fill="#8a94a0">cannot hand "extend" rules to a PRM</text>
-
-<text x="614" y="754" font-size="10.5" fill="#5c6b78" font-style="italic">Of eight current mechanisms, one passes all four: the penetration gate.</text>
+<text x="614" y="764" font-size="10.5" fill="#5c6b78" font-style="italic">Of eight current mechanisms, one passes all four: the penetration gate.</text>
 </svg>
